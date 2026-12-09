@@ -1,1 +1,17 @@
 /* Write your CSS here */
+
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.not-found-heading {
+  color: #1e293b;
+  font-family: 'Bree Serif', serif;
+  font-size: 32px;
+  text-align: center;
+}

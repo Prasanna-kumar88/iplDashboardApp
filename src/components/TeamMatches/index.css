@@ -1,1 +1,52 @@
 /* Write your CSS here */
+.team-matches-container {
+  min-height: 100vh;
+  padding: 25px 15px;
+  background-size: cover;
+  background-position: center;
+}
+
+.team-matches-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.team-banner {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.recent-matches-heading {
+  color: #ffffff;
+  font-family: Bree Serif;
+  font-size: 22px;
+  margin-top: 25px;
+}
+
+.recent-matches-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  list-style-type: none;
+  padding: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .team-matches-container {
+    padding: 45px;
+  }
+
+  .team-banner {
+    margin-bottom: 30px;
+  }
+
+  .recent-matches-heading {
+    font-size: 30px;
+  }
+
+  .recent-matches-list {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+}
